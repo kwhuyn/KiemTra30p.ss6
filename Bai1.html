@@ -7,21 +7,24 @@
 </head>
 <body>
     <script>
-        let student = [ "Quý, Nam, Lan, Hùng, Nam"];
+        let str = "Quý, Nam, Lan, Hùng, Nam";
 
-                    console.log("đảo ngược thứ tự",student.reverse);
-                    let reverseStudent = student.reverse();
-                    for(let i = 0; i< student.reverse; i++){
-                        console.log(`${i+1}.${student[i]}`);
-                    
-                    }
-                
-                    const search = number.includes();
-                    console.log("Tên Lan tồn tại trong mảng:",search);
-                    if(search != 1){
-                        alert("Tên lan không tồn tại trong mảng!")
-                    }
-    
+
+        let students = str.split(", "); 
+        console.log("Mảng students:", students);
+
+        students.reverse();
+        console.log("Mảng sau khi đảo ngược:", students);
+
+        if (students.includes("Lan")) {
+            console.log("Tên Lan tồn tại trong mảng");
+        } else {
+            console.log("Tên Lan không tồn tại trong mảng");
+        }
+
+        let firstIndexNam = students.indexOf("Nam");
+        console.log("Vị trí (index) đầu tiên của tên Nam là:", firstIndexNam);
+
         
     </script>
 </body>
