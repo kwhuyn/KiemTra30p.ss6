@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let money = [100, 200, 300, 400];
+    let sum ;
+      console.log("Gía trị của tổng phẩn tử:");
+      for(const value of money){
+        console.log(value);
+     }
+      for(const i in money){
+        console.log(i);
+
+      }
+      for( let i=0 ;i<money.length;i++){
+        if(i %2 ===0){
+           sum += money[i];
+    
+        }
+      }
+       console.log("Tổng các phần tử ở vị trí chẵn:",sum);
+    </script>
+</body>
+</html>
